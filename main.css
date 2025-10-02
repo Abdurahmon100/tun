@@ -1,0 +1,96 @@
+/* Asosiy style */
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  color: #111;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.container {
+  margin-top: 40px;
+  text-align: center;
+  width: 500px;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.top-bar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.top-bar input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #7b5dfb;
+  border-radius: 5px;
+}
+
+.top-bar button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  background: #7b5dfb;
+  color: white;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #7b5dfb;
+  padding: 10px;
+}
+
+li input[type="checkbox"] {
+  margin-right: 10px;
+}
+
+li span {
+  flex: 1;
+  text-align: left;
+  font-weight: bold;
+}
+
+li span.checked {
+  text-decoration: line-through;
+  color: gray;
+}
+
+li button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-left: 5px;
+  font-size: 16px;
+}
+
+/* 🌙 Dark Mode */
+body.dark {
+  background: #1d1d1d;
+  color: #eee;
+}
+
+body.dark input, 
+body.dark .top-bar button {
+  background: #111;
+  color: #fff;
+  border: 1px solid #7b5dfb;
+}
+
+body.dark li {
+  border-bottom: 1px solid #7b5dfb;
+}
